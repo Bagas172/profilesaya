@@ -1,0 +1,105 @@
+/* Font dan Reset */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+  scroll-behavior: smooth;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: #1f1f1f;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+p {
+  max-width: 600px;
+  margin: 0 auto 1rem;
+}
+
+button#toggle-theme {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+section {
+  padding: 4rem 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #6ee7ff;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.skills-grid div {
+  background: #1e1e1e;
+  padding: 1rem;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.skills-grid div:hover {
+  transform: scale(1.05);
+}
+
+.skills-grid i {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #00ffd5;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: #1f1f1f;
+  font-size: 0.9rem;
+}
+
+/* Light mode */
+body.light-mode {
+  background-color: #f0f0f0;
+  color: #121212;
+}
+
+body.light-mode header,
+body.light-mode footer {
+  background-color: #e0e0e0;
+}
+
+body.light-mode .skills-grid div {
+  background: #ffffff;
+}
+
+body.light-mode button#toggle-theme {
+  background: #ccc;
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+}
