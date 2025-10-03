@@ -1,55 +1,164 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Profil Programmer</title>
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> <!-- Font Awesome -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — [Nama Kamu]</title>
+
+  <!-- Import Google Font Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Import file CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header>
-    <h1>👨‍💻 Nama Kamu</h1>
-    <p>Programmer Multibahasa | Tech Enthusiast</p>
-    <button id="toggle-theme">Toggle Mode</button>
+<body class="theme-dark">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <!-- Logo atau nama -->
+      <a class="brand" href="#home">Your Name</a>
+
+      <!-- Tombol burger menu (muncul di mobile) -->
+      <button id="burger" class="burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Menu navigasi -->
+      <ul id="navList" class="nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li> <!-- ditambahkan -->
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <section id="about">
-    <h2>Tentang Saya</h2>
-    <p>Saya adalah seorang programmer yang menguasai berbagai bahasa pemrograman, termasuk Python, JavaScript, C++, Java, Go, dan Rust. Saya menyukai teknologi, open source, dan membangun solusi berbasis kode.</p>
-  </section>
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <!-- Teks hero -->
+        <div class="hero-content">
+          <h1 class="title">Hi, I’m <span class="accent">[Nama Kamu]</span></h1>
+          <p class="lead">Programmer specializing in <strong>Flutter</strong> &amp; <strong>Laravel</strong>.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">View My Projects</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
 
-  <section id="skills">
-    <h2>Keahlian</h2>
-    <div class="skills-grid">
-      <div><i class="fab fa-python"></i><span>Python</span></div>
-      <div><i class="fab fa-js"></i><span>JavaScript</span></div>
-      <div><i class="fab fa-java"></i><span>Java</span></div>
-      <div><i class="fab fa-cuttlefish"></i><span>C++</span></div>
-      <div><span>Go</span></div>
-      <div><span>Rust</span></div>
+        <!-- Foto profil dengan efek glow -->
+        <div class="hero-photo">
+          <div class="photo-ring">
+            <img src="https://via.placeholder.com/480" alt="Foto Profil [Nama Kamu]">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="section">
+      <div class="container card">
+        <h2>About</h2>
+        <p>
+          Saya seorang programmer yang berfokus pada Flutter & Laravel. 
+          Menyukai clean code, testing, dan arsitektur rapi.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <!-- Skill utama -->
+          <div class="skill card-hover"><div class="skill-icon">🦋</div><div class="skill-name">Flutter</div></div>
+          <div class="skill card-hover"><div class="skill-icon">🐘</div><div class="skill-name">Laravel</div></div>
+          <!-- Skill tambahan -->
+          <div class="skill card-hover"><div class="skill-icon">📄</div><div class="skill-name">HTML</div></div>
+          <div class="skill card-hover"><div class="skill-icon">🎨</div><div class="skill-name">CSS</div></div>
+          <div class="skill card-hover"><div class="skill-icon">✨</div><div class="skill-name">JavaScript</div></div>
+          <div class="skill card-hover"><div class="skill-icon">🔧</div><div class="skill-name">Git</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <!-- Project card -->
+          <article class="project card">
+            <img src="https://via.placeholder.com/800x450" alt="Project A screenshot">
+            <div class="project-body">
+              <h3>Project A</h3>
+              <p>Mobile app built with Flutter and Laravel backend.</p>
+              <div class="project-links">
+                <a href="#" class="link">GitHub</a>
+                <a href="#" class="btn btn-sm">Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <!-- Tambahkan project lain sesuai kebutuhan -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE SECTION ================= -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2>Experience</h2>
+        <div class="experience-list">
+          <article class="experience card-hover">
+            <h3>Flutter Developer — PT Teknologi Mobile</h3>
+            <span class="exp-duration">2021 - Sekarang</span>
+            <p>Membangun aplikasi mobile Flutter dengan integrasi API Laravel.</p>
+          </article>
+          <article class="experience card-hover">
+            <h3>Backend Developer — Startup XYZ</h3>
+            <span class="exp-duration">2019 - 2021</span>
+            <p>Mengembangkan REST API dengan Laravel untuk aplikasi mobile/web.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="section">
+      <div class="container card">
+        <h2>Contact</h2>
+        <form id="contactForm" class="contact-form" action="#" method="post">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Nama" required>
+            <input type="email" name="email" placeholder="Email" required>
+          </div>
+          <textarea name="message" rows="6" placeholder="Pesan" required></textarea>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <div class="socials">
+              <a href="#">GitHub</a> • <a href="#">LinkedIn</a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> [Nama Kamu]. All rights reserved.</small>
     </div>
-  </section>
-
-  <section id="portfolio">
-    <h2>Portfolio</h2>
-    <p>(Contoh project bisa ditambahkan di sini)</p>
-  </section>
-
-  <section id="contact">
-    <h2>Kontak</h2>
-    <p>Email: <a href="mailto:emailkamu@example.com">emailkamu@example.com</a></p>
-    <p>
-      <a href="https://github.com/username" target="_blank"><i class="fab fa-github"></i> GitHub</a> |
-      <a href="https://linkedin.com/in/username" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
-    </p>
-  </section>
-
-  <footer>
-    <p>© 2025 Nama Kamu. Dibuat dengan HTML, CSS, dan JS.</p>
   </footer>
 
+  <!-- Import file JS -->
   <script src="script.js"></script>
 </body>
 </html>
